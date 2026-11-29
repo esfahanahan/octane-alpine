@@ -50,7 +50,7 @@ Note: The container exposes port 8000 by default, which is the standard port for
 Note: The `--rm` flag automatically removes the container when it exits, preventing the accumulation of stopped containers on your system.
 
 ## What's Included
- - [Composer](https://getcomposer.org/) (v2 - updated)
+ - [Composer](https://getcomposer.org/) (v2.11.3)
  - [Laravel Octane](https://laravel.com/docs/octane) with Swoole Server
  - [Go-Supervisor](https://github.com/QPod/supervisord) for process management
  - Node.js & NPM for watch files (development)
