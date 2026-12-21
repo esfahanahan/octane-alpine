@@ -1,4 +1,4 @@
-FROM ghcr.io/esfahanahan/php-alpine:8.5.14-mysql-alpine3.24@sha256:91370320c1d552d6f602b00073d9f3cb355ebc0b6600d34551c51217b8eb624e AS swoole
+FROM ghcr.io/esfahanahan/php-alpine:8.5.14-mysql-alpine3.24@sha256:67770c62e06786c9c69196056e898f87cd23103fa68517ca960f36462a7976e5 AS swoole
 
 ENV OCTANE_SERVER=swoole
 
